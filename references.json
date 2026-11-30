@@ -1,0 +1,530 @@
+{
+ "schema_version": "0.1",
+ "updated": "2026-11-29",
+ "references": [
+  {
+   "id": "fu2021lunarpalace365",
+   "type": "preprint",
+   "authors": [
+    "Fu, Yuming",
+    "Yi, Zhihao",
+    "Du, Yao",
+    "Liu, Hui",
+    "Xie, Beizhen",
+    "Liu, Hong"
+   ],
+   "year": 2021,
+   "title": "Establishment of a closed artificial ecosystem to ensure human long-term survival on the moon",
+   "container": "bioRxiv",
+   "doi": "10.1101/2021.01.12.426282",
+   "tags": [
+    "facility-experiment",
+    "lunar-palace"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "demicco2023cornerstones",
+   "type": "article",
+   "authors": [
+    "De Micco, Veronica",
+    "Amitrano, Chiara",
+    "Mastroleo, Felice",
+    "Aronne, Giovanna",
+    "Battistelli, Alberto",
+    "Carnero-Diaz, Eugenie",
+    "De Pascale, Stefania",
+    "Detrell, Gisela",
+    "Dussap, Claude-Gilles",
+    "Ganigué, Ramon",
+    "Jakobsen, Øyvind Mejdell",
+    "Poulet, Lucie",
+    "Van Houdt, Rob",
+    "Verseux, Cyprien",
+    "Vlaeminck, Siegfried E.",
+    "Willaert, Ronnie",
+    "Leys, Natalie"
+   ],
+   "year": 2023,
+   "title": "Plant and microbial science and technology as cornerstones to Bioregenerative Life Support Systems in space",
+   "container": "npj Microgravity",
+   "volume": "9",
+   "pages": "69",
+   "doi": "10.1038/s41526-023-00317-9",
+   "tags": [
+    "review",
+    "crops",
+    "microbiome"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "ellery2021celss",
+   "type": "encyclopedia",
+   "authors": [
+    "Ellery, A."
+   ],
+   "year": 2021,
+   "title": "Closed Ecological Life Support Systems",
+   "container": "Encyclopedia",
+   "url": "https://encyclopedia.pub/entry/13129",
+   "tags": [
+    "review",
+    "biosphere-2",
+    "bios-3"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "allen2003biosphere2",
+   "type": "article",
+   "authors": [
+    "Allen, J. P.",
+    "Nelson, M.",
+    "Alling, A."
+   ],
+   "year": 2003,
+   "title": "The legacy of Biosphere 2 for the study of biospherics and closed ecological system",
+   "container": "Advances in Space Research",
+   "volume": "31",
+   "issue": "7",
+   "pages": "1629-1639",
+   "tags": [
+    "facility-experiment",
+    "biosphere-2"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "andre1992reducedpressure",
+   "type": "article",
+   "authors": [
+    "André, M.",
+    "Massimino, D."
+   ],
+   "year": 1992,
+   "title": "Growth of plants at reduced pressures: experiments in wheat, technological advantages and constraints",
+   "container": "Advances in Space Research",
+   "volume": "12",
+   "issue": "5",
+   "pages": "97-106",
+   "tags": [
+    "crops"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "gitelson1989longterm",
+   "type": "article",
+   "authors": [
+    "Gitelson, I. I.",
+    "Terskov, I. A.",
+    "Kovrov, B. G.",
+    "Lisovskii, G. M.",
+    "Okladnikov, Yu. N.",
+    "Sid'ko, F. Ya.",
+    "Trubachev, I. N.",
+    "Shilenko, M. P.",
+    "Alekseev, S. S.",
+    "Pan'kova, I. M.",
+    "Tirranen, L. S."
+   ],
+   "year": 1989,
+   "title": "Long-term experiments on man's stay in biological life-support system",
+   "container": "Advances in Space Research",
+   "volume": "9",
+   "issue": "8",
+   "pages": "65-71",
+   "tags": [
+    "facility-experiment",
+    "bios-3"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "gitelson2003manmade",
+   "type": "book",
+   "authors": [
+    "Gitelson, I. I.",
+    "Lisovsky, G. M.",
+    "MacElroy, R. D."
+   ],
+   "year": 2003,
+   "title": "Manmade closed ecological systems",
+   "publisher": "Taylor & Francis, London",
+   "isbn": "0-415-29998-5",
+   "tags": [
+    "review",
+    "bios-3"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "yang2022airdust",
+   "type": "article",
+   "authors": [
+    "Yang, Jianlou",
+    "Fu, Yuming",
+    "Liu, Hong"
+   ],
+   "year": 2022,
+   "title": "Microbiomes of air dust collected during the ground-based closed bioregenerative life support experiment \"Lunar Palace 365\"",
+   "doi": "10.1186/s40793-022-00399-0",
+   "tags": [
+    "microbiome",
+    "lunar-palace"
+   ],
+   "status": "incomplete",
+   "note": "Journal name, volume, and pages not confirmed."
+  },
+  {
+   "id": "yang2022fungal",
+   "type": "article",
+   "authors": [
+    "Yang, Jianlou",
+    "Hao, Zikai",
+    "Zhang, Lantao",
+    "Fu, Yuming",
+    "Liu, Hong"
+   ],
+   "year": 2022,
+   "title": "Surface fungal diversity and several mycotoxin-related genes' expression profiles during the Lunar Palace 365 experiment",
+   "doi": "10.1186/s40168-022-01350-8",
+   "tags": [
+    "microbiome",
+    "lunar-palace"
+   ],
+   "status": "incomplete",
+   "note": "Journal name, volume, and pages not confirmed."
+  },
+  {
+   "id": "nasa2022bvad",
+   "type": "report",
+   "authors": [
+    "National Aeronautics and Space Administration"
+   ],
+   "year": 2022,
+   "title": "Life Support Baseline Values and Assumptions Document",
+   "container": "NASA/TP-2015-218570, Revision 2",
+   "url": "https://ntrs.nasa.gov/api/citations/20210024855/downloads/BVAD_2.15.22-final.pdf",
+   "tags": [
+    "reference-values",
+    "crops"
+   ],
+   "status": "incomplete",
+   "note": "Individual authors not confirmed. Listed under the issuing agency."
+  },
+  {
+   "id": "wheeler2020verticalfarming",
+   "type": "report",
+   "authors": [
+    "Wheeler, Raymond M."
+   ],
+   "year": 2020,
+   "title": "NASA's Contributions to Vertical Farming",
+   "container": "NASA/TM-20205008832",
+   "url": "https://ntrs.nasa.gov/api/citations/20205008832/downloads/NASA%20TM-2020-5008832%20NASA's%20Contributions%20to%20Vertical%20Farming.pdf",
+   "tags": [
+    "crops",
+    "reference-values"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "wheeler2022seminar",
+   "type": "presentation",
+   "authors": [
+    "Wheeler, Raymond M."
+   ],
+   "year": 2022,
+   "title": "Bioregenerative Life Support for Sustainability in Space",
+   "container": "Seminar, University of Southern California, April 2022",
+   "url": "https://ntrs.nasa.gov/api/citations/20220006578/downloads/USC%20Talk%20on%20Bioregenerative%20Life%20Support%20April%202022.pdf",
+   "tags": [
+    "crops",
+    "review"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "dame1981oyster",
+   "type": "article",
+   "authors": [
+    "Dame, Richard F.",
+    "Patten, Bernard C."
+   ],
+   "year": 1981,
+   "title": "Analysis of energy flows in an intertidal oyster reef",
+   "container": "Marine Ecology Progress Series",
+   "volume": "5",
+   "pages": "115-124",
+   "tags": [
+    "network-analysis"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "finn1976measures",
+   "type": "article",
+   "authors": [
+    "Finn, J. T."
+   ],
+   "year": 1976,
+   "title": "Measures of ecosystem structure and function derived from analysis of flows",
+   "container": "Journal of Theoretical Biology",
+   "volume": "56",
+   "issue": "2",
+   "pages": "363-380",
+   "doi": "10.1016/S0022-5193(76)80080-X",
+   "tags": [
+    "network-analysis",
+    "methods"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "borrett2014enar",
+   "type": "article",
+   "authors": [
+    "Borrett, Stuart R.",
+    "Lau, Matthew K."
+   ],
+   "year": 2014,
+   "title": "enaR: An R package for Ecosystem Network Analysis",
+   "container": "Methods in Ecology and Evolution",
+   "volume": "5",
+   "pages": "1206-1213",
+   "tags": [
+    "network-analysis",
+    "methods"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "ulanowicz1986growth",
+   "type": "book",
+   "authors": [
+    "Ulanowicz, Robert E."
+   ],
+   "year": 1986,
+   "title": "Growth and Development: Ecosystems Phenomenology",
+   "publisher": "Springer, New York",
+   "doi": "10.1007/978-1-4612-4916-0",
+   "tags": [
+    "network-analysis",
+    "methods"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "lasseur2010melissa",
+   "type": "article",
+   "authors": [
+    "Lasseur, C.",
+    "Brunet, J.",
+    "de Weever, H.",
+    "Dixon, M.",
+    "Dussap, G.",
+    "Godia, F."
+   ],
+   "year": 2010,
+   "title": "MELiSSA: The European project of closed life support system",
+   "container": "Gravitational and Space Biology",
+   "volume": "23",
+   "issue": "2",
+   "tags": [
+    "melissa",
+    "review"
+   ],
+   "status": "incomplete",
+   "note": "Author list is truncated in the source used (six names confirmed). Page range not confirmed."
+  },
+  {
+   "id": "fu2016lunarpalace105",
+   "type": "article",
+   "authors": [
+    "Fu, Yuming",
+    "Li, Leyuan",
+    "Xie, Beizhen",
+    "Dong, Chen",
+    "Wang, Mingjuan",
+    "Jia, Boyang",
+    "Shao, Lingzhi",
+    "Dong, Yingying",
+    "Deng, Shengda",
+    "Liu, Hui",
+    "Liu, Guanghui",
+    "Liu, Bojie",
+    "Hu, Dawei",
+    "Liu, Hong"
+   ],
+   "year": 2016,
+   "title": "How to Establish a Bioregenerative Life Support System for Long-Term Crewed Missions to the Moon or Mars",
+   "container": "Astrobiology",
+   "volume": "16",
+   "issue": "12",
+   "pages": "925-936",
+   "doi": "10.1089/ast.2016.1477",
+   "tags": [
+    "facility-experiment",
+    "lunar-palace"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "wheeler2008productivities",
+   "type": "article",
+   "authors": [
+    "Wheeler, R. M."
+   ],
+   "year": 2008,
+   "title": "Crop productivities and radiation use efficiencies for bioregenerative life support",
+   "container": "Advances in Space Research",
+   "volume": "41",
+   "pages": "706-713",
+   "tags": [
+    "crops",
+    "reference-values"
+   ],
+   "status": "incomplete",
+   "note": "Only the first author is confirmed."
+  },
+  {
+   "id": "wheeler2017agriculture",
+   "type": "article",
+   "authors": [
+    "Wheeler, Raymond M."
+   ],
+   "year": 2017,
+   "title": "Agriculture for Space: People and Places Paving the Way",
+   "container": "Open Agriculture",
+   "volume": "2",
+   "pages": "14-32",
+   "doi": "10.1515/opag-2017-0002",
+   "tags": [
+    "review",
+    "crops"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "salisbury1997bios3",
+   "type": "article",
+   "authors": [
+    "Salisbury, Frank B.",
+    "Gitelson, Josef I.",
+    "Lisovsky, Genry M."
+   ],
+   "year": 1997,
+   "title": "Bios-3: Siberian Experiments in Bioregenerative Life Support",
+   "container": "BioScience",
+   "volume": "47",
+   "issue": "9",
+   "pages": "575-585",
+   "doi": "10.2307/1313164",
+   "tags": [
+    "facility-experiment",
+    "bios-3"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "nelson1993biosphere2",
+   "type": "article",
+   "authors": [
+    "Nelson, Mark",
+    "Burgess, Tony L.",
+    "Alling, Abigail",
+    "Alvarez-Romo, Norberto",
+    "Dempster, William F.",
+    "Walford, Roy L.",
+    "Allen, John P."
+   ],
+   "year": 1993,
+   "title": "Using a Closed Ecological System to Study Earth's Biosphere",
+   "container": "BioScience",
+   "volume": "43",
+   "issue": "4",
+   "pages": "225-236",
+   "doi": "10.2307/1312123",
+   "tags": [
+    "facility-experiment",
+    "biosphere-2"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "nelson2013challenges",
+   "type": "article",
+   "authors": [
+    "Nelson, M.",
+    "Dempster, W. F.",
+    "Allen, J. P."
+   ],
+   "year": 2013,
+   "title": "Key Ecological Challenges for Closed Systems Facilities",
+   "container": "Advances in Space Research",
+   "volume": "52",
+   "issue": "1",
+   "pages": "86-96",
+   "doi": "10.1016/j.asr.2013.03.019",
+   "tags": [
+    "review",
+    "biosphere-2"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "dempster2008atmospheric",
+   "type": "article",
+   "authors": [
+    "Dempster, W. F."
+   ],
+   "year": 2008,
+   "title": "Tightly closed ecological systems reveal atmospheric subtleties: experience from Biosphere 2",
+   "container": "Advances in Space Research",
+   "volume": "42",
+   "pages": "1951-1956",
+   "tags": [
+    "atmosphere",
+    "biosphere-2"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "gitelson2008creation",
+   "type": "article",
+   "authors": [
+    "Gitelson, Iosef I.",
+    "Lisovsky, Genry M."
+   ],
+   "year": 2008,
+   "title": "Creation of Closed Ecological Life Support Systems: Results, Critical Problems and Potentials",
+   "container": "Journal of Siberian Federal University. Biology",
+   "volume": "1",
+   "pages": "19-39",
+   "tags": [
+    "review",
+    "bios-3"
+   ],
+   "status": "complete"
+  },
+  {
+   "id": "tilly1968conespring",
+   "type": "article",
+   "authors": [
+    "Tilly, Laurence J."
+   ],
+   "year": 1968,
+   "title": "The structure and dynamics of Cone Spring",
+   "container": "Ecological Monographs",
+   "volume": "38",
+   "pages": "169-197",
+   "doi": "10.2307/1942291",
+   "tags": [
+    "network-analysis"
+   ],
+   "status": "complete"
+  }
+ ]
+}
